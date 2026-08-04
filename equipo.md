@@ -1,1 +1,1 @@
-"- Programador 2: NOMBRE_P2" 
+"- Programador 2: Luis Bravo Yanes" 
